@@ -1,6 +1,6 @@
 Hi, I'm Pedro! A Systems Analysis and Development student currently focusing my studies on Cloud Computing and DevOps practices.
 
-AWS Certified Cloud Practitioner
+AWS Certified Cloud Practitioner </br>
 GCP Generative AI Leader
 
 ## Social Media:
