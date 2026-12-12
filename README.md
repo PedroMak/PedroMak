@@ -1,6 +1,7 @@
 Hi, I'm Pedro! A Systems Analysis and Development student currently focusing my studies on Cloud Computing and DevOps practices.
 
 AWS Certified Cloud Practitioner
+GCP Generative AI Leader
 
 ## Social Media:
 <a href="https://www.linkedin.com/in/pedro-makhoul-a75329249">
